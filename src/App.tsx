@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { CookieBanner } from './components/CookieBanner'
 import { Footer } from './components/Footer'
+import { FloatingWhatsAppButton } from './components/FloatingWhatsAppButton'
 import { Header } from './components/Header'
 import { HomePage } from './pages/HomePage'
 import { PrivacyPage } from './pages/PrivacyPage'
@@ -16,6 +17,7 @@ function App() {
         <Route path="/privacidad" element={<PrivacyPage />} />
         <Route path="*" element={<HomePage />} />
       </Routes>
+      <FloatingWhatsAppButton />
       <Footer />
       <CookieBanner />
     </BrowserRouter>

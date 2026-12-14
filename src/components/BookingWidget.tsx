@@ -41,12 +41,13 @@ export function BookingWidget() {
   }, [])
 
   return (
-    <section className="availability-section" aria-labelledby="available-slots-title">
+    <section id="agenda" className="availability-section" aria-labelledby="available-slots-title">
       <div className="container">
         <div className="availability-section-header">
           <div>
             <span className="eyebrow">Agenda abierta</span>
             <h2 id="available-slots-title">Próximos turnos disponibles</h2>
+            <p className="availability-description">Consultas iniciales sin costo, por videollamada.</p>
           </div>
           <CalendarDays size={21} aria-hidden="true" />
           <Link to="/reservar" className="button button-outline">
