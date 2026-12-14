@@ -146,24 +146,22 @@ export function HomePage() {
           <div className="about-content">
             <p className="about-lead">
               Soy Patricio Fresia, abogado egresado de la Universidad Nacional
-              de Tucumán (UNT), con ejercicio profesional en San Miguel de
-              Tucumán. Actualmente me encuentro especializándome en Derecho
+              de Tucumán (UNT). Actualmente me encuentro especializándome en Derecho
               Penal en la Universidad de Buenos Aires (UBA). Mi práctica
               profesional está dedicada exclusivamente al Derecho Penal,
               brindando asesoramiento jurídico personalizado, con compromiso,
               responsabilidad y actualización constante. Acompaño a cada persona
               en la comprensión de su situación, el análisis de su caso y la
               evaluación de las distintas opciones legales disponibles,
-              ofreciendo orientación y acompañamiento durante el proceso. Si
-              necesitás realizar una consulta o recibir asesoramiento legal,
-              podés comunicarte conmigo.
+              ofreciendo orientación y acompañamiento durante el proceso.
             </p>
           
             <div className="education-list">
               <div className="education-item">
                 <span className="education-symbol">01</span>
                 <div>
-                  <strong>Universidad Nacional de Tucumán</strong>
+                   <strong>Abogado</strong>
+                   <strong>Universidad Nacional de Tucumán</strong>
                 </div>
               </div>
               <div className="education-item">
